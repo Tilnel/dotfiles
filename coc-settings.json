@@ -1,0 +1,32 @@
+{
+  "coc.preferences.hoverTarget": "echo",
+  "coc.preferences.noselect": false,
+  "diagnostic.checkCurrentLine": true,
+  "diagnostic.errorSign": ">>",
+  "diagnostic.warningSign": ">>",
+  "languageserver": {
+    "csharp-ls": {
+      "command": "/home/kaguya/.dotnet/tools/csharp-ls",
+      "filetypes": ["cs"],
+      "rootPatterns": ["*.csproj", ".vim/", ".git/", ".hg/"]
+    },
+    "clangd": {
+      "enable": false,
+      "command": "/usr/bin/clangd-20",
+      "args": [ "--inlay-hints=false" ],
+      "rootPatterns": [".git/", ".hg/"],
+      "filetypes": ["c", "cpp"],
+      "inlayHints.enable": false
+    },
+    "ccls": {
+      "command": "ccls",
+      "rootPatterns": [".ccls-root", ".git/", ".hg/"],
+      "filetypes": ["c", "cpp", "objc", "objcpp"],
+      "initializationOptions": {
+        "clang": {
+          "extraArgs": [ "-std=c23" ]
+        }
+      }
+    }
+  }
+}
